@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://hyperactivity.studio/org/p/hero.png" alt="hypraix" width="100%" />
+</p>
+
 # hypraix
 
 **Platform org** for HyperActivity’s shared contracts, ops, hubs, media,
