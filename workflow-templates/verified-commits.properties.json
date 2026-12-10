@@ -1,0 +1,4 @@
+{
+  "name": "Verified commits",
+  "description": "Minimal PR gate that requires every commit to be GitHub-Verified. Job name matches the hypraix org ruleset required check `verified-commits`."
+}
