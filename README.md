@@ -12,6 +12,7 @@ This public repository holds the GitHub organization defaults for
 | [`SECURITY.md`](SECURITY.md) | How to report a vulnerability |
 | [`SUPPORT.md`](SUPPORT.md) | Who to contact for support |
 | [`workflow-templates/`](workflow-templates/) | Org Actions workflow templates (when present on `main`) |
+| [`docs/mcp-server-cards.md`](docs/mcp-server-cards.md) | Maintainer pointer to the MCP discovery JSON standard. Not a public MCP announcement. |
 
 Company website: [hyperactivity.studio](https://hyperactivity.studio).  
 Platform hostnames may use `hypraix.com` when a feature needs them.
